@@ -1,6 +1,6 @@
 {
- "key": "eadd3276",
- "stars": 0,
+ "key": "ec6de7d6",
+ "stars": 1,
  "contributions": 12,
  "repos": 3,
  "followers": 1,
@@ -142,7 +142,7 @@
    "url": "https://github.com/ShinyUSB/ShinyKernel",
    "text": "ShinyKernel — custom kernel for Samsung Galaxy Note 10+ (SM-N9750/d2q), SM8150: 4.14.336, MGLRU, ThinLTO, SukiSU-Ultra KPM + UAPI-6 extensions, SuSFS, CAKE, bypass charging",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C",
    "topics": []
   },
